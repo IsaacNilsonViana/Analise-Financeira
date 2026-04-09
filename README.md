@@ -1,5 +1,9 @@
 # Análise de Finanças Pessoais
 
+Dataset utilizado: 
+- [Financial Transactions Dataset (Expenses & Income)
+](https://www.kaggle.com/datasets/artemkabseu/financial-transactions-dataset-expenses-and-income?resource=download)
+
 ## Problema
 Entender padrões de gastos e receitas ao longo do tempo para apoiar decisões financeiras mais conscientes.
 
